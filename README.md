@@ -1,1 +1,3 @@
 # Latihan-1-GIT
+
+REPOSITORI INI DIGUNAKAN UNTUK LATIHAN **Teknologi Web**.
